@@ -1,0 +1,28 @@
+{
+  "name": "open-buffer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Lightweight self-hosted Buffer and Typefully alternative built with Next.js App Router and @zumpo/sdk, featuring X 13.3x link-tax protection.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@zumpo/sdk": "^0.4.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.3"
+  }
+}
