@@ -42,6 +42,8 @@ When you select an X (`twitter`) account and paste any `http://` or `https://` U
 - **Timeline & Retry:** Lists upcoming and recent posts via `posts.listPosts` with status filters, per-platform delivery badges, published post links, error details, and 1-click retry via `posts.retryPost`.
 - **Self-Hoster Passcode Guard:** Set `OPEN_BUFFER_PASSCODE` to require a passcode (`x-open-buffer-passcode` header or HTTP Basic Auth) on all write routes (`POST /api/posts`, `POST /api/posts/[postId]/retry`).
 
+Moving a publishing queue from Zernio? Follow the [migration checklist](https://zumpo.io/guides/migrate-from-zernio) before you enable the new scheduler. For an existing slot-based client, [list schedules](https://docs.zumpo.io/reference/listQueueSlots) for the profile first. If the schedule is missing, [create it](https://docs.zumpo.io/reference/createQueueSlot). Otherwise, [update the intended queue](https://docs.zumpo.io/reference/updateQueueSlot) and read it back. New integrations should start with the queues API.
+
 ## Quick Start
 
 ### 1. Clone and install
